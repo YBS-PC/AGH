@@ -1,0 +1,27 @@
+! Description: rules for children devices (HomeProxy DNS rule with source IP)
+! Title: AGH_child
+! Подключать только в DNS-правиле с IP детских устройств, иначе запреты подействуют на всю сеть.
+! Без $important: список только из таких правил sing-box не принимает (missing conditions).
+#
+#||applovin.com^
+||battle.net^
+||blizzard.com^
+#||boltgaming.io^
+||t.me^
+||tdesktop.com^
+||telega.one^
+||telegra.ph^
+||telegram-cdn.org^
+||telegram.dog^
+||telegram.me^
+||telegram.org^
+||telegram.space^
+||telesco.pe^
+||tg.dev^
+||tx.me^
+#||unity3d.com.edgekey.net^
+#||unity3d.com^
+#||unity3dusercontent.com.edgesuite.net^
+||vungle.com^
+||wbagora.com^
+||wbinsights.com^
