@@ -1,5 +1,5 @@
 ! Description: rules for children devices (HomeProxy DNS rule with source IP)
-! Title: AGH_child
+! Title: AGH - child
 ! Подключать только в DNS-правиле с IP детских устройств, иначе запреты подействуют на всю сеть.
 ! Без $important: список только из таких правил sing-box не принимает (missing conditions).
 #
